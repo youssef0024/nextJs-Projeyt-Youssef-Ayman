@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="UTF-8"><title>NexShop API</title>
+<style>body{font-family:monospace;background:#0f172a;color:#e2e8f0;padding:2rem;max-width:700px;margin:auto}
+h1{color:#f59e0b}h2{color:#3b82f6;margin-top:2rem}
+.ep{background:#1e293b;padding:.4rem .8rem;border-radius:4px;margin:.3rem 0;font-size:.9rem}
+.get{color:#22c55e}.post{color:#f59e0b}.put{color:#3b82f6}.delete{color:#ef4444}
+</style></head>
+<body>
+<h1>⚡ NexShop REST API</h1>
+<p>Backend Jakarta EE — Port 8080 — Context: <code>/nexshop-backend</code></p>
+
+<h2>🔐 Auth</h2>
+<div class="ep"><span class="post">POST</span> /api/auth/login-client</div>
+<div class="ep"><span class="post">POST</span> /api/auth/login-admin</div>
+<div class="ep"><span class="post">POST</span> /api/auth/register</div>
+<div class="ep"><span class="get">GET</span>  /api/auth/me-client  <code>Header: X-Client-Id</code></div>
+
+<h2>📦 Produits</h2>
+<div class="ep"><span class="get">GET</span>    /api/produits  <code>?q=&cat=&pMin=&pMax=&mode=all</code></div>
+<div class="ep"><span class="get">GET</span>    /api/produits/{id}</div>
+<div class="ep"><span class="post">POST</span>  /api/produits</div>
+<div class="ep"><span class="put">PUT</span>   /api/produits/{id}</div>
+<div class="ep"><span class="delete">DELETE</span> /api/produits/{id}</div>
+
+<h2>🗂️ Catégories</h2>
+<div class="ep"><span class="get">GET</span> /api/categories</div>
+
+<h2>🛒 Commandes</h2>
+<div class="ep"><span class="get">GET</span>    /api/commandes/client       <code>Header: X-Client-Id</code></div>
+<div class="ep"><span class="get">GET</span>    /api/commandes/admin        <code>?statut=</code></div>
+<div class="ep"><span class="get">GET</span>    /api/commandes/panier       <code>Header: X-Client-Id</code></div>
+<div class="ep"><span class="get">GET</span>    /api/commandes/stats</div>
+<div class="ep"><span class="get">GET</span>    /api/commandes/{id}</div>
+<div class="ep"><span class="get">GET</span>    /api/commandes/{id}/facture  ⬇️ PDF Download</div>
+<div class="ep"><span class="post">POST</span>  /api/commandes/panier/ajouter</div>
+<div class="ep"><span class="post">POST</span>  /api/commandes/passer</div>
+<div class="ep"><span class="put">PUT</span>   /api/commandes/{id}/statut</div>
+<div class="ep"><span class="put">PUT</span>   /api/commandes/{id}/note-admin</div>
+<div class="ep"><span class="put">PUT</span>   /api/commandes/lignes/{id}</div>
+<div class="ep"><span class="delete">DELETE</span> /api/commandes/lignes/{id}</div>
+
+<h2>👥 Clients (admin)</h2>
+<div class="ep"><span class="get">GET</span> /api/clients</div>
+</body></html>
