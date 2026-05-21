@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-slate-50 text-slate-900 antialiased; }
+}
+
+@layer components {
+  .btn-primary   { @apply bg-blue-700 hover:bg-blue-800 text-white font-semibold px-4 py-2 rounded-lg transition-colors; }
+  .btn-secondary { @apply bg-slate-200 hover:bg-slate-300 text-slate-800 font-semibold px-4 py-2 rounded-lg transition-colors; }
+  .btn-danger    { @apply bg-red-600 hover:bg-red-700 text-white font-semibold px-4 py-2 rounded-lg transition-colors; }
+  .btn-accent    { @apply bg-amber-500 hover:bg-amber-600 text-white font-semibold px-4 py-2 rounded-lg transition-colors; }
+  .card          { @apply bg-white rounded-xl shadow-sm border border-slate-100 p-6; }
+  .input         { @apply w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent; }
+  .badge-EN_ATTENTE     { @apply bg-amber-100 text-amber-800 text-xs font-semibold px-2.5 py-1 rounded-full; }
+  .badge-CONFIRMEE      { @apply bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-1 rounded-full; }
+  .badge-EN_PREPARATION { @apply bg-violet-100 text-violet-800 text-xs font-semibold px-2.5 py-1 rounded-full; }
+  .badge-EXPEDIEE       { @apply bg-cyan-100 text-cyan-800 text-xs font-semibold px-2.5 py-1 rounded-full; }
+  .badge-LIVREE         { @apply bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-1 rounded-full; }
+  .badge-ANNULEE        { @apply bg-red-100 text-red-800 text-xs font-semibold px-2.5 py-1 rounded-full; }
+  .badge-PANIER         { @apply bg-slate-100 text-slate-600 text-xs font-semibold px-2.5 py-1 rounded-full; }
+}
